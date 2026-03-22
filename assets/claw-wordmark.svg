@@ -1,0 +1,12 @@
+<svg width="72" height="16" viewBox="0 0 72 16" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title">
+  <title>Claw</title>
+  <defs>
+    <linearGradient id="word" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ffffff"/>
+      <stop offset="1" stop-color="#d7d7d7"/>
+    </linearGradient>
+  </defs>
+  <rect x="0.5" y="2.5" width="10" height="10" rx="3" fill="none" stroke="#f3f3f3" stroke-width="1.2"/>
+  <path d="M3.2 9.7L5.1 5.1L7.1 9.1L8.3 6.7" fill="none" stroke="#ffffff" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="15" y="12" font-family="Lucida Grande, Arial, Helvetica, sans-serif" font-size="12" font-weight="700" fill="url(#word)">Claw</text>
+</svg>

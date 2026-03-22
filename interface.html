@@ -1,0 +1,460 @@
+<!DOCTYPE html>
+<html lang="en-us">
+<head>
+<meta http-equiv="content-type" content="text/html; charset=utf-8">
+<meta name="viewport" content="width=1024">
+<meta name="description" content="Explore the clawOS interface: material realism, glass depth, liquid gloss, and tactile controls.">
+<title>Claw - Interface</title>
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<svg class="liquid-svg-defs" aria-hidden="true" focusable="false" width="0" height="0">
+  <defs>
+    <filter id="liquid-refraction-soft" x="-20%" y="-20%" width="140%" height="140%" color-interpolation-filters="sRGB">
+      <feTurbulence type="fractalNoise" baseFrequency="0.012 0.02" numOctaves="2" seed="7" result="noise"></feTurbulence>
+      <feDisplacementMap in="SourceGraphic" in2="noise" scale="6" xChannelSelector="R" yChannelSelector="G"></feDisplacementMap>
+    </filter>
+    <filter id="liquid-refraction-fine" x="-15%" y="-15%" width="130%" height="130%" color-interpolation-filters="sRGB">
+      <feTurbulence type="fractalNoise" baseFrequency="0.018 0.034" numOctaves="1" seed="11" result="noise"></feTurbulence>
+      <feDisplacementMap in="SourceGraphic" in2="noise" scale="3" xChannelSelector="R" yChannelSelector="G"></feDisplacementMap>
+    </filter>
+  </defs>
+</svg>
+
+<div id="globalheader">
+  <ul id="globalnav">
+    <li id="gn-claw"><a href="index.html"><img class="wordmark" src="assets/claw-wordmark.svg" alt="Claw"></a></li>
+    <li id="gn-interface" class="current"><a href="interface.html">Interface</a></li>
+    <li id="gn-clawosnav"><a href="clawos.html">clawOS</a></li>
+    <li id="gn-downloads"><a href="download.html">Downloads</a></li>
+    <li id="gn-support"><a href="support.html">Support</a></li>
+  </ul>
+  <div id="globalsearch">
+    <input type="search" placeholder="Search" title="Search functionality coming in Beta 1." aria-label="Search clawOS site">
+  </div>
+</div>
+
+<div id="productheader">
+  <h2><a href="interface.html">Interface</a></h2>
+  <a class="notify" href="download.html#beta-details">Early Beta</a>
+  <ul>
+    <li><a href="index.html">Overview</a></li>
+    <li><a href="clawos.html#what-is-clawos">clawOS</a></li>
+    <li class="current"><a href="#design-language">Interface</a></li>
+    <li><a href="download.html#beta-details">Early Beta</a></li>
+    <li><a href="support.html#topics">Support</a></li>
+  </ul>
+</div>
+
+<div id="wrapper">
+  <div id="main">
+    <div class="maincap top"></div>
+    <div id="content">
+      <div class="subhero dark" id="design-language">
+        <h1>clawOS Interface</h1>
+        <h2>Material realism. Glass depth. Full atmosphere.</h2>
+        <p>clawOS is being designed to feel like a believable object: yellow paper notes, stitched leather calendar surfaces, glass windows, glossy liquid buttons, shelves with real depth, and a rich field of visual cues that make every screen feel alive.</p>
+        <div style="display:flex; justify-content:center; gap:10px; margin-top:20px; position:relative; z-index:1;">
+          <span class="glass-badge"><span class="badge-dot"></span>Live Preview</span>
+          <span class="glass-badge">Paper &amp; Leather</span>
+          <span class="glass-badge">Liquid Glass</span>
+          <span class="glass-badge">Beta Soon</span>
+        </div>
+      </div>
+
+      <div class="experience-ribbon">
+        <div class="ribbon-item">
+          <img src="assets/icon-paper.svg" alt="">
+          <span>Paper notes</span>
+        </div>
+        <div class="ribbon-item">
+          <img src="assets/icon-leather.svg" alt="">
+          <span>Leather stitching</span>
+        </div>
+        <div class="ribbon-item">
+          <img src="assets/icon-glass.svg" alt="">
+          <span>Glass layers</span>
+        </div>
+        <div class="ribbon-item">
+          <img src="assets/icon-shelf.svg" alt="">
+          <span>Wood shelves</span>
+        </div>
+        <div class="ribbon-item">
+          <img src="assets/icon-gloss.svg" alt="">
+          <span>Liquid gloss</span>
+        </div>
+        <div class="ribbon-item">
+          <img src="assets/icon-depth.svg" alt="">
+          <span>Real depth</span>
+        </div>
+      </div>
+
+      <div class="app-dock">
+        <a class="dock-icon" href="#paper">
+          <img src="assets/icon-notes.svg" alt="">
+          <span>Notes</span>
+        </a>
+        <a class="dock-icon" href="#calendar">
+          <img src="assets/icon-leather.svg" alt="">
+          <span>Calendar</span>
+        </a>
+        <a class="dock-icon" href="#glass">
+          <img src="assets/icon-glass.svg" alt="">
+          <span>Windows</span>
+        </a>
+        <a class="dock-icon" href="#shelf">
+          <img src="assets/icon-shelf.svg" alt="">
+          <span>Media</span>
+        </a>
+        <a class="dock-icon" href="#material-library">
+          <img src="assets/icon-chrome.svg" alt="">
+          <span>Chrome</span>
+        </a>
+        <a class="dock-icon" href="#design-language">
+          <img src="assets/icon-focus.svg" alt="">
+          <span>Focus</span>
+        </a>
+      </div>
+
+      <div class="ui-preview-grid material-library" id="material-library">
+        <div class="ui-card notes" id="paper">
+          <div class="ui-card-head">Notes</div>
+          <div class="ui-card-body">
+            <div class="card-icon"><img src="assets/icon-paper.svg" alt=""></div>
+            <div class="card-title">A legal pad, not a flat text box.</div>
+            <p>Warm paper tone, ruled lines, and a red margin make it instantly readable.</p>
+          </div>
+        </div>
+        <div class="ui-card calendar" id="calendar">
+          <div class="ui-card-head">Calendar</div>
+          <div class="ui-card-body">
+            <div class="card-icon"><img src="assets/icon-leather.svg" alt=""></div>
+            <div class="card-title">Leather, stitching, and weight.</div>
+            <p>The interface borrows from bound materials so the app feels familiar on sight.</p>
+          </div>
+        </div>
+        <div class="ui-card glass" id="glass">
+          <div class="ui-card-head">Windows</div>
+          <div class="ui-card-body">
+            <div class="card-icon"><img src="assets/icon-glass.svg" alt=""></div>
+            <div class="card-title">Liquid glass and glossy controls.</div>
+            <p>Translucent panes, layered chrome, and rich blue controls with real visual weight.</p>
+          </div>
+          <div class="card-demo-btns" aria-hidden="true">
+            <span class="card-demo-btn primary"></span>
+            <span class="card-demo-btn secondary"></span>
+          </div>
+        </div>
+        <div class="ui-card shelf" id="shelf">
+          <div class="ui-card-head">Media</div>
+          <div class="ui-card-body">
+            <div class="card-icon"><img src="assets/icon-shelf.svg" alt=""></div>
+            <div class="card-title">Shelves that feel arranged in space.</div>
+            <p>Content sits on wood and polished surfaces instead of floating abstractly.</p>
+          </div>
+          <div class="card-demo-shelf" aria-hidden="true"></div>
+        </div>
+      </div>
+
+      <div class="material-lab-panel glass-surface">
+        <div class="panel-head">
+          <h2>Material Lab</h2>
+        </div>
+        <div class="panel-body">
+          <p>Test the core finishes that shape clawOS: liquid blue action buttons, polished chrome controls, translucent glass search fields, stitched toggles, and sliders with visible depth.</p>
+          <div class="material-lab-grid">
+            <div class="lab-module">
+              <div class="lab-head">
+                <img src="assets/icon-buttons.svg" alt="">
+                <span>Buttons</span>
+              </div>
+              <p>Each action surface keeps its bevel, gloss line, and dimensional edge while changing material.</p>
+              <div class="lab-buttons">
+                <button class="lab-button primary is-active" type="button" data-material="Blue action">Blue Action</button>
+                <button class="lab-button chrome" type="button" data-material="Chrome action">Chrome Action</button>
+                <button class="lab-button leather" type="button" data-material="Leather action">Leather Action</button>
+              </div>
+            </div>
+            <div class="lab-module">
+              <div class="lab-head">
+                <img src="assets/icon-slider.svg" alt="">
+                <span>Sliders</span>
+              </div>
+              <p>Move through gloss and chrome depth with controls that stay tactile across the full range.</p>
+              <div class="lab-slider-row">
+                <input class="lab-slider" type="range" min="0" max="100" value="72" data-label="Gloss">
+                <span class="lab-readout">72%</span>
+              </div>
+              <div class="lab-slider-row">
+                <input class="lab-slider" type="range" min="0" max="100" value="38" data-label="Depth">
+                <span class="lab-readout">38%</span>
+              </div>
+            </div>
+            <div class="lab-module">
+              <div class="lab-head">
+                <img src="assets/icon-search.svg" alt="">
+                <span>Glass Search</span>
+              </div>
+              <p>Translucent panes keep the chrome below visible while softening the contrast with blur.</p>
+              <label class="lab-search">
+                <img src="assets/icon-glass.svg" alt="">
+                <input type="search" placeholder="Search the material library" title="Search functionality coming in Beta 1." aria-label="Search the material library">
+              </label>
+            </div>
+            <div class="lab-module">
+              <div class="lab-head">
+                <img src="assets/icon-toggle.svg" alt="">
+                <span>Toggles and Swatches</span>
+              </div>
+              <p>Glass overlays and material swatches stay visually related so the whole system reads as one family.</p>
+              <div class="lab-slider-row">
+                <label class="lab-toggle">
+                  <input type="checkbox" checked>
+                  <span></span>
+                </label>
+                <div class="chip-row">
+                  <span class="material-chip"><img src="assets/icon-paper.svg" alt=""> Paper</span>
+                  <span class="material-chip"><img src="assets/icon-leather.svg" alt=""> Leather</span>
+                  <span class="material-chip"><img src="assets/icon-glass.svg" alt=""> Glass</span>
+                  <span class="material-chip"><img src="assets/icon-shelf.svg" alt=""> Shelf</span>
+                </div>
+              </div>
+            </div>
+          </div>
+          <p class="lab-caption" id="material-lab-status">Live material preview: Blue action, gloss 72%, depth 38%, glass overlay on.</p>
+        </div>
+      </div>
+
+      <div class="icon-feature-grid">
+        <div class="icon-feature">
+          <img src="assets/icon-pressable.svg" alt="">
+          <h3>Pressable controls</h3>
+          <p>Buttons carry gloss, bevel, and shadow so they feel ready to click.</p>
+        </div>
+        <div class="icon-feature">
+          <img src="assets/icon-notes.svg" alt="">
+          <h3>Readable surfaces</h3>
+          <p>Notes, shelves, calendars, and windows all signal their purpose on sight.</p>
+        </div>
+        <div class="icon-feature">
+          <img src="assets/icon-chrome.svg" alt="">
+          <h3>Chrome and light</h3>
+          <p>Highlights, reflections, and pane edges create a believable system of layers.</p>
+        </div>
+        <div class="icon-feature">
+          <img src="assets/icon-focus.svg" alt="">
+          <h3>Immediate understanding</h3>
+          <p>The interface tells you what it is before you have to think about it.</p>
+        </div>
+      </div>
+
+      <div class="storysection">
+        <div class="storygrid">
+          <div class="storycopy">
+            <h2>What skeuomorphic means here.</h2>
+            <p>Skeuomorphic design means the interface looks enough like a real object that you immediately understand what it is for. That is why a note can feel like paper and a button can look like it actually depresses.</p>
+            <p>clawOS uses that clarity on purpose. It is not trying to hide its controls. It is trying to make them obvious and satisfying.</p>
+          </div>
+          <div class="storyaside">
+            <div class="asideslab glass-surface">
+              <h3>Core principle</h3>
+              <ul>
+                <li>This is digital, but it looks real</li>
+                <li>Realism teaches function</li>
+                <li>Depth clarifies what to touch or click</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="storysection alt">
+        <div class="storygrid">
+          <div class="storycopy">
+            <h2>Bold material language.</h2>
+            <p>The interface uses literal surfaces: stitched leather, legal-pad notes, glossy icons, and cues that are direct about what each app is meant to be.</p>
+            <p>That makes clawOS playful, obvious, and confident. It does not whisper what a screen is for. It shows you.</p>
+          </div>
+          <div class="storyaside">
+            <div class="asideslab glass-surface">
+              <h3>Materials</h3>
+              <ul>
+                <li>Paper</li>
+                <li>Leather</li>
+                <li>Wood shelves</li>
+                <li>Reflective icon gloss</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="storysection">
+        <div class="storygrid">
+          <div class="storycopy">
+            <h2>Premium desktop finish.</h2>
+            <p>The second half of the look is the finish: reflective surfaces, glass-like windows, liquid buttons, and a more measured use of depth.</p>
+            <p>That keeps the realism from becoming cluttered. It gives clawOS a polished, premium feel instead of a noisy one.</p>
+          </div>
+          <div class="storyaside">
+            <div class="asideslab glass-surface">
+              <h3>Finish</h3>
+              <ul>
+                <li>Glossy liquid controls</li>
+                <li>Layered translucent panes</li>
+                <li>Measured, premium depth</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="experience-stage">
+        <h3>A workspace that feels alive.</h3>
+        <div class="glass-window stage-window">
+          <div class="glass-window-titlebar">
+            <div class="glass-window-dots">
+              <span class="glass-window-dot close"></span>
+              <span class="glass-window-dot min"></span>
+              <span class="glass-window-dot expand"></span>
+            </div>
+            <span class="glass-window-title">clawOS Workspace</span>
+          </div>
+          <div class="glass-window-body">
+            <div class="stage-columns">
+              <div class="stage-sidebar">
+                <div class="stage-pill"></div>
+                <div class="stage-line short"></div>
+                <div class="stage-line"></div>
+                <div class="stage-line"></div>
+                <div class="stage-line short"></div>
+              </div>
+              <div class="stage-main">
+                <div class="stage-note"></div>
+                <div class="stage-shelf-row">
+                  <span></span>
+                  <span></span>
+                  <span></span>
+                </div>
+                <div class="stage-buttons">
+                  <b></b>
+                  <b></b>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="cta-strip">
+        <h3>clawOS feels vivid, tactile, and unmistakable.</h3>
+        <p>Every surface, control, icon, and pane is there to make clawOS feel immediate, premium, and easy to understand the moment it appears.</p>
+        <a href="clawos.html#what-is-clawos" class="primary-btn">Read About clawOS</a>
+        <a href="download.html#beta-details" class="secondary-btn">Early Beta Details</a>
+      </div>
+    </div>
+    <div class="maincap bottom"></div>
+  </div>
+
+  <div id="pagefooter">
+    <div class="column first">
+      <div class="pf-label coming-soon">Interface</div>
+      <h3>clawOS Interface</h3>
+      <p>Paper, leather, shelves, gloss, icons, and layered glass depth.</p>
+      <a href="#design-language" class="notify-footer">Explore the Interface</a>
+    </div>
+    <div class="column last">
+      <div class="pf-label beta">Early Beta</div>
+      <h3>clawOS</h3>
+      <a href="download.html" class="get-btn">Early Beta Details</a>
+      <p class="sosumi">An early beta release date for clawOS will be announced later.</p>
+    </div>
+  </div>
+
+  <div id="globalfooter">
+    <div id="breadory">
+      <ol id="breadcrumbs">
+        <li class="home"><a href="index.html">Home</a></li>
+        <li><a href="clawos.html">clawOS</a></li>
+        <li>Interface</li>
+      </ol>
+
+      <div id="directorynav">
+        <div class="column first">
+          <h3>clawOS</h3>
+          <ul>
+            <li><a href="clawos.html#what-is-clawos">What is clawOS?</a></li>
+            <li><a href="download.html">Early Beta Details</a></li>
+          </ul>
+          <h3>Interface</h3>
+          <ul>
+            <li><a href="#design-language">Design Language</a></li>
+            <li><a href="#material-library">Material Library</a></li>
+          </ul>
+        </div>
+        <div class="column">
+          <h3>Paper and Leather</h3>
+          <ul>
+            <li><a href="#paper">Paper Notes</a></li>
+            <li><a href="#calendar">Leather Calendar</a></li>
+          </ul>
+          <h3>Glass and Depth</h3>
+          <ul>
+            <li><a href="#glass">Glass Windows</a></li>
+            <li><a href="#shelf">Shelf Media</a></li>
+          </ul>
+        </div>
+        <div class="column">
+          <h3>clawOS Story</h3>
+          <ul>
+            <li><a href="clawos.html#no-complexity">No Complexity</a></li>
+            <li><a href="clawos.html#integration">Integration</a></li>
+            <li><a href="clawos.html#precision-design">Precision Design</a></li>
+          </ul>
+        </div>
+        <div class="column">
+          <h3>Downloads</h3>
+          <ul>
+            <li><a href="download.html">Early Beta Coming Soon</a></li>
+            <li><a href="download.html#beta-details">Beta Details</a></li>
+          </ul>
+          <h3>Support</h3>
+          <ul>
+            <li><a href="support.html#topics">Help Topics</a></li>
+            <li><a href="support.html#contact">Contact Us</a></li>
+          </ul>
+        </div>
+        <div class="column last">
+          <h3>Claw</h3>
+          <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="support.html#about">Claw Info</a></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+
+    <p class="gf-note">Read about the upcoming clawOS early beta on the <a href="download.html">Downloads</a> page, then explore the <a href="#design-language">Interface</a> page to experience paper, leather, glass, shelves, icons, and layered chrome.</p>
+
+    <ul class="gf-links">
+      <li><a href="support.html#about">Claw Info</a></li>
+      <li><a href="support.html#topics">Site Map</a></li>
+      <li><a href="#design-language">Interface</a></li>
+      <li><a href="support.html#contact">Contact Us</a></li>
+    </ul>
+
+    <div class="gf-sosumi">
+      <p>Copyright &copy; 2025 Claw Computers, Inc. All rights reserved.</p>
+      <ul>
+        <li><a href="support.html#contact">Terms of Use</a></li>
+        <li><a href="support.html#developer">Privacy Policy</a></li>
+      </ul>
+    </div>
+  </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
